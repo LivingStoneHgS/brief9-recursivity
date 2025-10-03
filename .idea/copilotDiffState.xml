@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/exo1-somme/src/main/java/Somme.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/exo1-somme/src/main/java/Somme.java" />
+              <option name="originalContent" value="public class Somme {&#10;    public static void main(String[] args) {&#10;        System.out.println(&quot;Somme main running.&quot;);&#10;        // Example usage&#10;        int n = 5;&#10;        System.out.println(&quot;Somme(&quot; + n + &quot;) = &quot; + somme(n));&#10;    }&#10;&#10;    // Recursive function to compute the sum of n and all previous integers&#10;    public static int somme(int n) {&#10;        if (n &lt;= 0) {&#10;            return 0;&#10;        }&#10;        return n + somme(n - 1);&#10;    }&#10;}" />
+              <option name="updatedContent" value="public class Somme {&#10;    public static void main(String[] args) {&#10;        System.out.println(&quot;Somme main running.&quot;);&#10;        // Example usage&#10;        int n = 5;&#10;        System.out.println(&quot;Somme(&quot; + n + &quot;) = &quot; + somme(n));&#10;    }&#10;&#10;    // Recursive function to compute the sum of n and all previous integers&#10;    public static int somme(int n) {&#10;        if (n &lt;= 0) {&#10;            return 0;&#10;        }&#10;        return n + somme(n - 1);&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/exo3/foo/page.html">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/exo3/foo/page.html" />
+              <option name="originalContent" value="&lt;html&gt;&#10;    &lt;body&gt;&#10;        &lt;h1&gt;Curiosity&lt;/h1&gt;&#10;        &lt;p&gt;The important thing is not to stop questioning. (Albert Einstein)&lt;/p&gt;&#10;    &lt;/body&gt;&#10;&lt;/html&gt;&#10;&#10;" />
+              <option name="updatedContent" value="&lt;html&gt;&#10;    &lt;body&gt;&#10;        &lt;h1&gt;Curiosity&lt;/h1&gt;&#10;        &lt;p&gt;The important thing is not to stop questioning. (Albert Einstein)&lt;/p&gt;&#10;    &lt;/body&gt;&#10;&lt;/html&gt;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/exo3/foo/quote.txt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/exo3/foo/quote.txt" />
+              <option name="originalContent" value="Imagination is more important than knowledge. (Albert Einstein)&#10;&#10;" />
+              <option name="updatedContent" value="Imagination is more important than knowledge. (Albert Einstein)" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
