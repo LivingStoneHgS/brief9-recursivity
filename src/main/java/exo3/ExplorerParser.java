@@ -8,9 +8,12 @@ import java.util.List;
 
 public class ExplorerParser {
     public static void main(String[] args) {
+        // Partie 1 : exploration des fichiers
         System.out.println("ExplorerParser main running.");
         File startDir = new File("src/main/java/exo3/foo");
-        List<File> htmlFiles = listHtmlFiles(startDir);
+        List<File> htmlFiles = null; // à vous d'utiliser listHtmlFiles(..)
+
+        // Partie 2 : parsing des fichiers
         for (File f : htmlFiles) {
             System.out.println(f.getPath());
             try {
@@ -24,21 +27,17 @@ public class ExplorerParser {
     }
 
     // Recursive function to list all .html files in a folder and its subfolders
-    public static List<File> listHtmlFiles(File folder) {
-        List<File> htmlFiles = new ArrayList<>();
-        File[] files = folder.listFiles();
-        if (files != null) {
-            /* VOTRE CODE ICI
-            *
-            * Pourront vous être utiles :
-            * - file.isDirectory() qui retourne true si file est un dossier
-            * - file.isFile() qui retourne true si file est un fichier
-            * - file.getName() qui retourne le nom du fichier (avec son extension)
-            * - file.getPath() qui retourne le chemin complet du fichier
-            * - String.endsWith(".html") qui retourne true si la chaîne de caractères se termine par ".html"
-            * */
-        }
-        return htmlFiles;
+    public static void listHtmlFiles(/* à vous de passer le(s) bon(s) paramètre(s) */) {
+        /* VOTRE CODE ICI
+        *
+        * Pourront vous être utiles :
+        * - file.isDirectory() qui retourne true si file est un dossier
+        * - file.isFile() qui retourne true si file est un fichier
+        * - file.getName() qui retourne le nom du fichier (avec son extension)
+        * - file.getPath() qui retourne le chemin complet du fichier
+        * - string.endsWith(".html") qui retourne true si la chaîne de caractères se termine par ".html"
+        * - folder.listFiles() qui retourne la liste des fichiers et dossiers dans folder
+        * */
     }
 
     private static void parseHtml(String content /* Vos paramètres supplémentaires ici */) throws Exception {
@@ -70,14 +69,14 @@ public class ExplorerParser {
                     "self-closing" };
         } else if (tagContent.startsWith("/")) { // closing tag
             return new String[]{
-                    tagContent.substring(1).split("\\s")[0],
+                    tagContent.substring(1).split("\\s")[0], // split on space to ignore attributes
                     String.valueOf(close + 1),
                     "closing"};
         } else { // opening tag
             return new String[]{
-                    tagContent.split("\\s")[0],
+                    tagContent.split("\\s")[0], // split on space to ignore attributes
                     String.valueOf(close + 1),
-                    "opening"}; // split on space to ignore attributes
+                    "opening"};
         }
     }
 
